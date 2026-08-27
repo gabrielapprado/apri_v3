@@ -1,0 +1,24 @@
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+    
+}
+.formulario label{
+    font-size: 18px;
+    color: var(--text);
+}
+.formulario input, .formulario textarea{
+    border: 1px solid var(--dourado);
+    border-radius: 15px;
+    padding: 10px;
+    font-size: 14px;
+    color: var(--text);
+    background-color: transparent;
+    width: 80%;
+}
+

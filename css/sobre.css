@@ -1,0 +1,116 @@
+.sobre-cards {
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.sobre-cards .card1 {
+  flex: 1 1 15rem;
+  width: 100%;
+  max-width: 18rem;
+  margin: 0;
+  padding: 1.5rem;
+  background-color: #f7f1e6;
+}
+
+.sobre-card-icon {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  background: rgba(166, 45, 55, 0.12);
+  color: var(--vermelho);
+  font-size: 1.5rem;
+}
+
+.sobre-panel {
+  background: #fff;
+  border: 2px solid rgba(219, 173, 56, 0.2);
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+
+.sobre-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sobre-list-item {
+  background: rgba(219, 173, 56, 0.12);
+  border-radius: 0.75rem;
+  padding: 0.85rem 1rem;
+  color: var(--borgonha);
+  font-size: 0.95rem;
+}
+
+.sobre-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.sobre-chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.5rem 0.9rem;
+  background: rgba(166, 45, 55, 0.12);
+  color: var(--borgonha);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+footer.sobre-footer {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 0;
+  min-height: auto;
+}
+
+footer.sobre-footer .sobre-footer-grid {
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem;
+  display: grid;
+  gap: 2rem;
+}
+
+footer.sobre-footer .sobre-footer-grid > div {
+  width: auto;
+  margin: 0;
+}
+
+footer.sobre-footer a {
+  width: fit-content;
+}
+
+@media (min-width: 768px) {
+  footer.sobre-footer .sobre-footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  }
+}
+
+    /* ── Responsivo: 1 card no mobile ── */
+    @media (max-width: 600px) {
+      .card { flex: 0 0 100%; }
+    }
+
+    /* ── Responsivo: 2 cards no tablet ── */
+    @media (min-width: 601px) and (max-width: 860px) {
+      .card { flex: 0 0 calc(50% - 8px); }
+    }
+
+.linha-dourada {
+  border: none;
+  border-top: 2px solid var(--dourado);
+  width: 60px;
+  margin: 0;
+}

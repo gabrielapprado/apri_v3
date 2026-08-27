@@ -1,0 +1,475 @@
+/* ===================================================================
+   associados.css
+   CSS específico da página associados.html.
+   Depende de global.css já estar carregado antes deste arquivo
+   (variáveis de cor, reset, header/footer, .cards, .secao_*, .titulo1,
+   .texto1, .linha, .caixa_texto, .btn2 etc. já vêm de lá).
+
+   Este arquivo reúne:
+   - Regras que já existiam em style-ana.css e são usadas por esta página
+   - .as-doc-btn e .formulario, resgatados do style.css antigo
+     (eram usados aqui mas não tinham ido para nenhum arquivo novo —
+     por isso a página "perdia" esses estilos)
+   - As variáveis --icone-fundo e --icone-fundo-claro, que eram usadas
+     em várias regras mas nunca tinham sido definidas em lugar nenhum
+     (por isso o fundo dos ícones dos cards saía transparente).
+     Ajuste os valores abaixo se quiser um tom diferente.
+   =================================================================== */
+
+:root {
+    --branco: rgb(255, 255, 255);
+    --ambar-transp: rgba(217, 140, 72, 0.137);
+    --icone-fundo: var(--wire-light);
+    --icone-fundo-claro: var(--bg);
+}
+
+/* ---------- Seções gerais da página ---------- */
+
+#secao-sobre-associado,
+#secao-como-associar {
+    background-color: var(--bg);
+    padding-bottom: 4rem;
+}
+
+#secao-como-associar {
+    background-color: var(--ambar-transp) !important;
+}
+
+#caixa_texto-associado {
+    background-color: var(--bg);
+    width: 100% !important;
+    text-align: center;
+}
+
+.caixa_texto {
+    padding: 5% 3% 5% 3% !important;
+    justify-content: center;
+}
+
+#form-solicitacao-associado {
+    background-color: var(--icone-fundo-claro);
+    padding: 4rem 0;
+}
+
+/* ---------- "O que é ser Associado" (cards com ícone) ---------- */
+
+#cards-beneficios-associado {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 2rem;
+}
+
+.separacao-cards {
+    padding: 0%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3.5rem;
+}
+
+.card-patrono {
+    background-color: var(--branco) !important;
+    width: 350px;
+    height: 250px;
+    margin: 10px;
+    border: #DBAD38 1px solid;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: center;
+    font-size: medium;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    gap: 10%;
+    padding: 5%;
+}
+
+.card-associado {
+    width: 25%;
+    padding-top: 4%;
+    gap: 5%;
+    justify-content: normal;
+}
+
+.card-associado b {
+    font-size: 1.2rem;
+}
+
+.card-associado .icone {
+    padding: 0;
+    margin: 0;
+}
+
+.icone {
+    margin: 5%;
+    padding: 1%;
+}
+
+.icone .bi {
+    padding-top: 2.5% !important;
+    padding-bottom: 0.5% !important;
+}
+
+#cards-beneficios-associado .card-patrono i {
+    background-color: var(--icone-fundo);
+    color: var(--rose);
+    border-radius: 50%;
+    padding: 15px;
+    font-size: 1.8rem;
+    display: inline-block;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ---------- "Como se Associar" (processo + valor simbólico) ---------- */
+
+#cards-processo-associar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    max-width: 80%;
+    margin: 2.5rem auto;
+}
+
+#cards-processo-associar .beneficios h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2.5rem;
+    color: var(--vermelho);
+    margin: 0.5rem 0;
+}
+
+#card-comoassoci {
+    height: 30rem;
+    justify-content: center;
+    padding-top: 3%;
+}
+
+#secao-como-associar .card-comoparticipar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-comoparticipar {
+    background-color: var(--branco);
+    width: 95%;
+    padding: 3%;
+    padding-top: 5%;
+    height: 40rem;
+    margin: 10px;
+    border: #DBAD38 1px solid;
+    border-radius: 10px;
+    text-align: start;
+    justify-content: start;
+    font-size: medium;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.card-divisao {
+    width: 75% !important;
+}
+
+.texto-participa {
+    width: 90%;
+    font-size: 1rem;
+}
+
+.b-participa,
+.beneficios {
+    padding-left: 5%;
+}
+
+.beneficios ul li {
+    display: flex;
+    align-items: center;
+}
+
+.beneficios ul li::before {
+    font-family: "bootstrap-icons";
+    content: "\F272";
+    color: var(--dourado);
+    display: inline-block;
+    width: 1em;
+    font-size: 1rem;
+}
+
+.beneficios p {
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+
+.processo-A li {
+    list-style-type: decimal;
+    display: list-item !important;
+}
+
+ol {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+#participa-associ {
+    padding-bottom: 10%;
+    display: flex;
+    justify-content: center;
+}
+
+.icone-correto {
+    color: var(--dourado);
+    font-size: 200%;
+    height: auto;
+    padding-top: 2%;
+    padding-right: 2%;
+}
+
+.participa-texto-p {
+    font-size: 0.8rem;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-bottom: 30px;
+}
+
+.fundo-branco {
+    background-color: var(--branco);
+}
+
+.fundo-branco h3 {
+    display: inline-flex;
+    padding-top: 5%;
+}
+
+/* Cartão "Contribuição Financeira" dentro de #card-valorsimb.
+   Renomeado de #valorsimbolico (id estava duplicado) para
+   #card-valorsimbolico — nome que já existia aqui no CSS mas
+   não batia com nenhum id do HTML. */
+#card-valorsimbolico {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#valorsimb-texto {
+    display: inline-flex;
+    gap: 50px;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 10%;
+    padding-left: 35px;
+}
+
+#valorsimb-texto h3 {
+    display: flex;
+    align-items: center;
+}
+
+#card-valorsimb {
+    align-items: center;
+    justify-content: center;
+    padding-top: 0;
+    padding-bottom: 20px;
+    margin: 0;
+}
+
+#valor-simbolico {
+    padding: 10%;
+    align-items: center;
+    background-color: var(--ambar-transp);
+    border: 2px;
+    border-radius: 10%;
+    text-align: center;
+}
+
+/* ---------- Bloco "baixar lista" (duplicado do card acima) ---------- */
+
+#card-baixar {
+    align-items: center;
+    justify-content: center;
+    padding-top: 0;
+    padding-bottom: 20px;
+    margin: 0;
+    width: 80%;
+}
+
+#baixa-lista {
+    display: flex;
+    flex-direction: column;
+}
+
+#baixa-lista li::before {
+    content: none !important;
+    display: none !important;
+}
+
+.baixa-listinha {
+    padding-left: 10px;
+}
+
+.beneficios ul,
+.baixa-lista ul {
+    display: flex;
+    flex-direction: column;
+}
+
+::-webkit-file-upload-button {
+    display: none;
+}
+
+/* ---------- Formulário de solicitação ---------- */
+
+#titulo-formulario {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--branco);
+    padding-bottom: 4%;
+}
+
+#titulo-formulario h1 {
+    padding-top: 13.5%;
+    padding-bottom: 5%;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+    width: 30vw;
+}
+
+.formulario label {
+    font-size: 18px;
+    color: var(--text);
+}
+
+.formulario input,
+.formulario textarea {
+    border: 1px solid var(--dourado);
+    border-radius: 15px;
+    padding: 10px;
+    font-size: 14px;
+    color: var(--text);
+    background-color: transparent;
+    width: 80%;
+}
+
+.formulario-patronos {
+    width: 80%;
+    gap: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.formulario-patronos label {
+    width: 80%;
+}
+
+.linha-form {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    gap: 10%;
+    justify-content: start;
+    align-items: center;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.paragrafo-form {
+    width: 100%;
+    text-align: start;
+    font-size: 1rem;
+    padding: 0;
+    padding-left: 1%;
+}
+
+.btn-form-patro,
+.linhaun-form input,
+.linhaun-form textarea {
+    width: 100%;
+}
+
+#form-associado {
+    background-color: var(--branco);
+    margin: 0 auto;
+    padding: 2.5rem;
+}
+
+#form-associado .linhaun-form input,
+#form-associado .linhaun-form textarea {
+    width: 100% !important;
+}
+
+#form-associado textarea {
+    min-height: 110px;
+}
+
+.botao-patrono {
+    border: 0;
+    width: 19rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    font-size: 1.5rem;
+    justify-content: center;
+    font-family: "Lato", sans-serif;
+}
+
+/* Resgatado do style.css antigo — só existia lá, por isso os botões
+   "Baixar Estatuto Social" e "Enviar Solicitação" perdiam o estilo
+   quando a página parava de carregar o style.css antigo. */
+.as-doc-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    background: #dbad38;
+    color: #4B1919;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-family: "Lato", sans-serif;
+    transition: background 0.2s;
+}
+
+.as-doc-btn:hover {
+    background: #cfa334;
+}
+
+/* ---------- Ícone/interesse (usado no card "Processo de Associação") ---------- */
+
+.interessado {
+    display: flex;
+    align-items: center;
+    width: 24%;
+}
+
+.interesse {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    border-radius: 15px;
+    align-items: center;
+    flex-direction: column;
+    padding: 10%;
+    gap: 10%;
+    justify-content: center;
+}
+
+.interesse p {
+    padding: 0.5rem;
+}

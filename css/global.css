@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+:root{ --vermelho: #A62D37;
+    --rose: #A64951;
+    --dourado: #DBAD38;
+    --ambar: #D98B48;
+    --borgonha: #4B1919;
+    --bg: #F5F0EE;
+    --wire: #C4B5B0;
+    --wire-light: #E2D8D5;
+    --text: #2A1A1A;
+    --backgroundbtnlight: #8A6F6A;
+    --preto:rgb(15, 0, 0);
+} 
+body{
+     font-family: "Playfair Display", serif;
+        }
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body, section{
+        color: var(--text);
+        background-color: var(--bg);
+}
+.texto1{
+    color: var(--wire);
+    font-family: "Lato", sans-serif;
+    font-size: 1.2rem;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.texto2{
+    color: var(--text);
+    font-family: "Lato", sans-serif;
+    font-size: 1.15rem;
+    margin: 30px;
+}
+
+.titulo1{
+    font-size: 2.75rem;
+    color: var(--bg);
+    margin: 10px;
+}
+
+.titulo2{
+    font-size: 2rem;
+    color: var(--borgonha);
+    margin: 5px;
+}
+
+.titulo3{
+    font-size: 1.35rem;
+    color: var(--borgonha);
+    margin: 2.5px;
+}
+.primeiro{
+  margin: 0% 20% 0% 20%;
+}
+header, footer{
+    font-family: "lato", sans-serif;
+    letter-spacing: 0.03em;
+    font-weight: 400;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+    background-color: var(--vermelho);
+    color: var(--backgroundbtnlight);
+    padding: 20px;
+    height: 64px;
+}
+header img{
+    height: 50px;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+footer{
+    background-color: var(--borgonha);
+    min-height: 60vh;
+    color: var(--wire);
+    justify-content: space-between;
+    align-content: start;
+}
+footer h2{
+    color: var(--dourado);
+}
+footer div{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    margin: 50px;
+    padding: 0;
+    gap: 10px;
+}
+footer img {
+    width: 75px;
+}
+
+header button, header a{
+    color: var(--bg);
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+li{
+    list-style: none;
+}
+footer a{
+    color: var(--wire);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 15px;
+    width: fit-content;
+}
+#direitos{
+    background-color: var(--borgonha);
+    color: var(--wire);
+    justify-content: space-between;
+    align-content: start;
+    text-align: center;
+}
+
+ul{
+    font-size: 13.28px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+header button:hover, header a:hover{
+    cursor: pointer;
+}
+.ativa{
+  position: relative;
+  color: var(--dourado);
+}
+
+.ativa::after{
+  content: "";
+  position: absolute;
+  left: -3px;
+  right: -3px;
+  bottom: 0px;
+  height: 2px;
+  background: var(--dourado);
+}
+.secao_vermelha{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--vermelho);
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 2px 2px 20px rgba(0,0,0,0.2);
+    min-height: 50vh;
+    text-align: center;
+    padding: 20px;
+}
+.secao_vermelha h2 {
+    font-size: 40px;
+}
+.secao_bege1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: var(--text);
+    background-color: var(--bg);
+    align-items: center;
+    justify-content: start;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.2);
+    padding: 80px 0;
+    text-align: center;
+}
+.secao_bege2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--wire-light);
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.2);
+    min-height: 70vh;
+    text-align: center;
+    padding: 20px;
+}
+.linha{
+    border: none;
+    border-radius: 10px;
+    height: 3px;
+    background-color: var(--dourado);
+    margin: 5px 0;
+    width: 80px;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;      
+    gap: 50px;
+    justify-content: space-evenly;
+}
+.card1{
+    background-color: white;
+    width: 400px;
+    min-height: 480px;        
+    padding: 0 0 24px 0;       
+    margin: 10px;
+    border: #DBAD38 1px solid;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.card1 img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card1 .tag{
+    margin: 16px 20px 0;
+    align-self: flex-start;
+    margin-left: 20px;
+}
+
+.card1 .titulo3{
+    margin: 16px 24px 24px;   
+    line-height: 1.4;
+}
+
+.card1 .btn-dourado{
+    width: 160px;
+    height: 44px;
+    align-self: center;
+    margin-top: auto;         
+    margin-bottom: 20px;
+}
+
+.card-info{
+    background-color: white;
+    border: #DBAD38 1px solid;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    padding: 30px 24px;
+    margin: 10px auto;
+}
+
+.card-info h2{
+    margin-bottom: 16px;
+}
+
+.card-info p{
+    line-height: 1.6;
+    font-family: "Lato", sans-serif;
+}
+
+
+.card-info--missao{
+    width: 90%;
+    max-width: 900px;   
+}
+
+.card-info--missao p{
+    max-width: 700px;   
+    margin: 0 auto;
+}
+.btn-dourado{
+    background-color: var(--rose);
+    border: none;
+    color: #fff ;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+    margin: 20px;
+    border-radius: 30px;
+    transition: all 0.4s ease-in-out;
+}
+.btn2{
+    background-color: var(--vermelho);
+    border: solid 1.3px var(--dourado);
+    color: var(--wire-light);
+    font-weight: 600;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    font-family: "Lato", sans-serif;
+    margin: 20px;
+    border-radius: 30px;
+    transition: all 0.4s ease-in-out;
+}
+.space_between{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 80%;
+}
+button:hover{
+    filter: brightness(110%);
+    cursor: pointer;
+}   
+
+.btn-dourado:hover{
+    filter: brightness(110%);
+    transition: 0.3s;
+}
+.botoes{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    padding-bottom: 10px;
+    
+}
+.secao_direita{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    background-color: var(--wire-light);
+}
+
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: aparecer 1s ease forwards;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.secao_bege{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: var(--text);
+    background-color: var(--wire-light);
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.2);
+    min-height: 80vh;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.btn-semcor{
+    background-color: var(--bg);
+    border: 1px solid black;
+    color: var(--text);
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 10px;
+    border-radius: 40px;
+}
+.btn-semcor:hover{
+    background-color: var(--wire-light);
+    color: var(--preto);
+    transition: 0.3s;
+}
+
+#corpo{
+    justify-items: center;
+}
+
+#apadrinhar {
+    background-color: var(--dourado);
+    border-radius: 30px;
+    padding: 10px;
+    border: none;
+    color: var(--text);
+    font-size: medium;
+}
+#apadrinhar:hover{
+    background-color: var(--ambar);
+    color: var(--preto);
+    transition: 0.3s;
+}
+
+.legenda{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    color: var(--bg);
+}
+
+.larger {
+  background: transparent;
+  font-size: 18px;
+  color: #E2D8D5;
+  margin: 0;
+  font-family: "lato", sans-serif;
+}
